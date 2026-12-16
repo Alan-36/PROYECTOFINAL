@@ -1,6 +1,6 @@
 # Medición Diferencial Dual-PPG y Estimación de Presión Arterial mediante Desacoplo Hemodinámico
 
-**Autor:** Alan Alexis Romero C. (`AARC`)  
+**Autor:** Alan Antonio Romero Cruz (`AARC`)  
 **Experiencia Educativa:** Instrumentación Biomédica  
 **Plataforma:** ESP32 (Dual-I2C + ADC 12 bits) & MATLAB  
 
